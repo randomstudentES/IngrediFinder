@@ -1,1 +1,1 @@
-# IngrediFinder
+# Picks&Mix
