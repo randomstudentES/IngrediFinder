@@ -1,0 +1,14 @@
+@font-face {
+    font-family: "DuckSans-Bold";
+    src: url("../fuentes/DuckSansProduct-Bold.woff2");
+}
+
+@font-face {
+    font-family: "DuckSans-Medium";
+    src: url("../fuentes/DuckSansProduct-Medium.woff2");
+}
+
+@font-face {
+    font-family: "Ducksans-Regular";
+    src: url("../fuentes/DuckSansProduct-Regular.woff2");
+}

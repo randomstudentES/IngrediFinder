@@ -1,0 +1,154 @@
+/*
+Paleta Colores
+- #84994F Verde
+- #FFE797 Amarillo
+- #FCB53B Naranja
+- #A72703 Rojo
+*/
+
+:root {
+    --verde: #84994F;
+    --verdeHover: #607231;
+    --amarillo: #FFE797;
+    --naranja: #FCB53B;
+    --naranja-oscuro: #D89A2B;
+    --rojo: #A72703;
+}
+
+html, body {
+    height: 100%;
+    padding: 0px;
+    margin: 0px;
+}
+
+.topNavBar {
+    background-color: var(--verde);
+    display: flex;
+    justify-content: space-between;
+}
+
+.topNavBar * {
+    color: white;
+    font-weight: bold;
+}
+
+* {
+    font-family: "DuckSans-Regular";
+}
+
+.logo{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 24px;
+}
+
+.logo, .botones button {
+    cursor: pointer;
+}
+
+.botones {
+    height: inherit;
+}
+
+.botones button {
+    padding: 20px;
+    background-color: transparent;
+    border: none;
+    height: 100%;
+    font-size: 16px;
+}
+
+.botones button:hover {
+    background-color: var(--verdeHover);
+}
+
+.body {
+    background-color: var(--amarillo);
+}
+
+.bannerBackground {
+    height: 400px;
+    overflow: hidden;
+    background-image: url("../imagenes/banner.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.banner {
+    backdrop-filter: blur(20px);
+    height: 400px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+.banner h1{
+    text-align: center;
+    font-size: 72px;
+    margin: 0px;
+    color: white;
+    font-family: "DuckSans-Bold";
+}
+
+.banner h2 {
+    color: white;
+    font-weight: normal;
+}
+
+.banner button {
+    border-radius: 10px;
+    background-color: transparent;
+    color: white;
+    padding: 20px;
+    /* border: 2px solid var(--verde); */
+    border: transparent;
+    font-size: 24px;
+    background-color: var(--naranja);
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+.banner button:hover {
+    background-color: var(--naranja-oscuro);
+    box-shadow: 0px 0px 10px var(--naranja);
+    cursor: pointer;
+}
+
+.imagenTexto {
+    display: flex;
+    width: 60%;
+    margin: auto;
+    justify-content: space-between;
+    /* border: 1px solid pink; */
+    padding: 30px;
+}
+
+.imagenTexto img {
+    height: 150px;
+    transform: rotate(30deg);
+}
+
+.texto {
+    text-align: right;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Alineación adecuada */
+    width:fit-content;
+}
+
+.imagenTexto p {
+    text-align:center;
+    width: 40%;
+    margin: 0; /* Asegura que no haya margen adicional */
+    text-align: justify;
+    text-justify: inter-word;
+}
